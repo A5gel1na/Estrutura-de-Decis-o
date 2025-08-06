@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Soma Números</title>
+    <script src="js/scripts.js"> </script>
+    <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+
+<body>
+    <header class="banner">
+        <h1>Tomando Decisões no Código JS</h1>
+        <p>
+            Esta página usa estruturas de decisão para ir
+            além do processamento sequencial, permitindo que
+            o código JS execute ações diferentes com base em
+            condições específicas.
+        </p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Cor Favorita (Ex00)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label for="cores">Você gosta mais do azul ou do vermelho?</label>
+                    <select id="cores">
+                        <option value="VERMELHO">Eu gosto mais do Vermelho</option>
+                        <option value="AZUL">Eu gosto mais do Azul</option>
+                    </select>
+                </div>
+                <div>
+                    <button type="button" onclick="Ex00_CorFavorita()">Analisar Cor</button>
+                    <p> &nbsp;</p>
+                </div>
+            </form>
+            <div id="Ex00-caixa-vermelha"
+                 class="caixa-resultado" 
+                 style="background-color: #ff6347;">
+                Ótima escolha! Vermelho é uma cor vibrante!
+            </div>
+            <div id="Ex00-caixa-azul"
+                 class="caixa-resultado" 
+                 style="background-color: #47a0ff;">
+                Excelente! Azul transmite calma e tranquilidade!
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Analisa um Número (Ex01)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label for="Ex01-num1">Número 1:</label>
+                    <input type="number" id="Ex01-num1">
+                </div>
+                <div>
+                    <button type="button" onclick="Ex01_AnalisaNumero()">Processar</button>
+                    <p class="resultado">Resultado: <span id="Ex01_Saida"></span> </p>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Determina o maior numero (Ex02)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label for="Ex02-num1">Número 1:</label>
+                    <input type="number" id="Ex02-num1">
+                </div>
+                <div>
+                    <label for="Ex02-num2">Número 2:</label>
+                    <input type="number" id="Ex02-num2">
+                </div>
+                <div>
+                    <button type="button" onclick="Ex02_MaiorNumero()">Processar</button>
+                    <p class="resultado">Resultado: <span id="Ex02_Saida"></span> </p>
+                </div>
+            </form>
+        </section>
+
+         <section>
+            <h2>Verificador de Idade (Ex03)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label for="Ex03Idade">Idade:</label>
+                    <input type="number" id="Ex03Idade">
+                </div>
+                <div>
+                    <button type="button" onclick="Ex03_Idade()">Processar</button>
+                    <p class="resultado">Resultado: <span id="Ex03_Saida"></span> </p>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Verificador de Idade- Modificação (Ex03)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label for="Ex03Idade_mod1">Ano de nascimento:</label>
+                    <input type="number" id="Ex03Idade_mod1">
+                </div>
+                <div>
+                    <button type="button" onclick="Ex03_Idade_mod1()">Processar</button>
+                    <p class="resultado">Resultado: <span id="Ex03_Saida_mod1"></span> </p>
+                </div>
+            </form>
+        </section>
+
+         <section>
+            <h2>Verificador Ímpar ou Par (Ex04)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label for="Ex04-num">Número:</label>
+                    <input type="number" id="Ex04-num">
+                </div>
+                <div>
+                    <button type="button" onclick="Ex04_ImparPar()">Processar</button>
+                    <p class="resultado">Resultado: <span id="Ex04_Saida"></span> </p>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Calculadora de média com aprovação (Ex05)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label for="nota1Ex05">1° nota:</label>
+                    <input type="number" id="nota1Ex05">
+                </div>
+
+                <div>
+                    <label for="nota2Ex05">2° nota:</label>
+                    <input type="number" id="nota2Ex05">
+                </div>
+
+                <div>
+                    <label for="nota3Ex05">3° nota:</label>
+                    <input type="number" id="nota3Ex05">
+                </div>
+                <div>
+                    <button type="button" onclick="Ex05_Média()">Calcular</button>
+                    <p class="resultado">Média: <span id="Ex05_Saida"></span> </p>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Calculadora de média com aprovação- Modificação (Ex05)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label for="nota1Ex05_mod">1° nota:</label>
+                    <input type="number" id="nota1Ex05_mod">
+                </div>
+
+                <div>
+                    <label for="nota2Ex05_mod">2° nota:</label>
+                    <input type="number" id="nota2Ex05_mod">
+                </div>
+
+                <div>
+                    <label for="nota3Ex05_mod">3° nota:</label>
+                    <input type="number" id="nota3Ex05_mod">
+                </div>
+                <div>
+                    <button type="button" onclick="Ex05_Média_mod()">Calcular</button>
+                    <p class="resultado">Média: <span id="Ex05_Saida_mod"></span> </p>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Validador de senha (Ex06)</h2>
+            <form class="tabela-CSS">
+                <div>
+                    <label>Senha:</label>
+                    <input type="password" id="senhaEx06" placeholder="Digite sua senha!">
+                    <button type="button" onclick="Ex06_MostraSenha()" id="btnSenha">Mostrar Senha</button>
+                </div>
+                <div>
+                    <button type="button" onclick="Ex06_Senha()">Processar</button>
+                    <p class="resultado">Senha: <span id="Ex06_Saida"></span> </p>
+                </div>
+            </form>
+        </section>
+
+
+    </main>
+</body>
+
+</html>
